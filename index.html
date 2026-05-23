@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المعلمة سمية حجازي - للتأسيس والمرحلة الابتدائية</title>
+    <!-- Bootstrap 5 RTL -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+    <!-- Google Fonts (Cairo) -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-gold: #c5a85c;
+            --dark-gold: #a3873c;
+            --royal-blue: #1e3d59;
+            --light-bg: #f8f9fa;
+            --text-dark: #2b2b2b;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #ffffff;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, var(--royal-blue) 0%, #112233 100%);
+            color: white;
+            padding: 100px 0;
+            position: relative;
+            border-bottom: 8px solid var(--primary-gold);
+        }
+
+        .hero-section::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff" fill-opacity="1" d="M0,224L80,213.3C160,203,320,181,480,181.3C640,181,800,203,960,213.3C1120,224,1280,224,1360,224L1440,224L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"></path></svg>');
+            background-size: cover;
+        }
+
+        .badge-teacher {
+            background-color: var(--primary-gold);
+            color: #112233;
+            font-weight: 700;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+        }
+
+        /* Cards & Features */
+        .custom-card {
+            border: none;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background: white;
+            border-top: 5px solid var(--primary-gold);
+        }
+
+        .custom-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(197, 168, 92, 0.15);
+        }
+
+        .icon-box {
+            width: 70px;
+            height: 70px;
+            background-color: rgba(197, 168, 92, 0.1);
+            color: var(--dark-gold);
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        /* Buttons */
+        .btn-gold {
+            background-color: var(--primary-gold);
+            color: #112233;
+            font-weight: 700;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-gold:hover {
+            background-color: var(--dark-gold);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+            font-weight: 700;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #20ba5a;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        /* Section Headings */
+        .section-title {
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 50px;
+            font-weight: 700;
+            color: var(--royal-blue);
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--primary-gold);
+            border-radius: 2px;
+        }
+
+        footer {
+            background-color: #112233;
+            color: #aebecc;
+            padding: 30px 0;
+            border-top: 5px solid var(--primary-gold);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Hero Section -->
+    <header class="hero-section text-center text-md-start">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-md-7 text-center text-md-end">
+                    <span class="badge badge-teacher mb-3"><i class="fa-solid fa-graduation-cap me-2"></i>صانعة أجيال المستقبل</span>
+                    <h1 class="display-3 fw-black mb-3">المعلمة <span style="color: var(--primary-gold);">سمية حجازي</span></h1>
+                    <p class="lead mb-4 fs-4">رحلة تعليمية متميزة تجمع بين التأسيس الصحيح للمرحلة الابتدائية وبناء قدرات أطفال الحضانة بأساليب تربوية حديثة ومبتكرة.</p>
+                    <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-md-start">
+                        <a href="https://wa.me/201280548102" target="_blank" class="btn btn-whatsapp btn-lg shadow">
+                            <i class="fa-brands fa-whatsapp style-icon me-2"></i>تواصل عبر الواتساب
+                        </a>
+                        <a href="tel:01280548102" class="btn btn-gold btn-lg shadow">
+                            <i class="fa-solid fa-phone me-2"></i>اتصال مباشر
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-5 text-center">
+                    <!-- أيقونة تعبيرية فخمة تدل على التعليم -->
+                    <div class="p-4" style="background: rgba(255,255,255,0.05); border-radius: 30px; border: 1px solid rgba(255,255,255,0.1);">
+                        <i class="fa-solid fa-book-open-reader" style="font-size: 10rem; color: var(--primary-gold);"></i>
+                        <h3 class="mt-4 text-white">تأسيس دائم.. لمستقبل واعد</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- الأقسام والمراحل الدراسية -->
+    <section class="py-5 bg-light">
+        <div class="container py-4">
+            <h2 class="text-center section-title">المراحل والخدمات التعليمية</h2>
+            
+            <div class="row g-4 justify-content-center">
+                <!-- كارت مرحلة الحضانة -->
+                <div class="col-lg-5 col-md-6">
+                    <div class="card custom-card p-4 h-100 text-center">
+                        <div class="icon-box mx-auto">
+                            <i class="fa-solid fa-child-reaching"></i>
+                        </div>
+                        <h3 class="fw-bold mb-3" style="color: var(--royal-blue);">مرحلة التأسيس (الحضانة)</h3>
+                        <p class="text-muted fw-bold">أولى حضانة & ثانية حضانة</p>
+                        <hr class="w-50 mx-auto">
+                        <ul class="list-unstyled text-end mx-auto d-inline-block">
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> <strong>اللغة العربية:</strong> الحروف، النطق الصحيح، والقرائية.</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> <strong>الرياضيات:</strong> الأرقام، المهارات الحسابية البسيطة.</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> <strong>اللغة الإنجليزية (English):</strong> الصوتيات (Phonics) والكلمات الأساسية.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- كارت المرحلة الابتدائية -->
+                <div class="col-lg-5 col-md-6">
+                    <div class="card custom-card p-4 h-100 text-center">
+                        <div class="icon-box mx-auto">
+                            <i class="fa-solid fa-user-graduate"></i>
+                        </div>
+                        <h3 class="fw-bold mb-3" style="color: var(--royal-blue);">المرحلة الابتدائية</h3>
+                        <p class="text-muted fw-bold">شرح وافي ومتابعة مستمرة</p>
+                        <hr class="w-50 mx-auto">
+                        <ul class="list-unstyled text-end mx-auto d-inline-block">
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> <strong>اللغة العربية:</strong> قواعد النحو، الإملاء، وتحسين الخط.</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> <strong>الرياضيات:</strong> المناهج الحديثة، الفهم العميق للمسائل.</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> <strong>متابعة دورية:</strong> اختبارات مستمرة لتقييم مستوى الطالب.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- لماذا المعلمة سمية؟ -->
+    <section class="py-5">
+        <div class="container py-4">
+            <h2 class="text-center section-title">لماذا تختار المعلمة سمية حجازي؟</h2>
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="fa-solid fa-heart mb-3" style="font-size: 2.5rem; color: #e44d26;"></i>
+                        <h4 class="fw-bold">أسلوب تربوي محبب</h4>
+                        <p class="text-muted">التعامل مع الأطفال بطرق مبتكرة تجعلهم يحبون المواد الدراسية ويفهمونها بسهولة.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="fa-solid fa-star mb-3" style="font-size: 2.5rem; color: var(--primary-gold);"></i>
+                        <h4 class="fw-bold">خبرة وتخصص</h4>
+                        <p class="text-muted">تخصص تام في مناهج الحضانة والابتدائي لضمان التأسيس السليم بدون تعقيد.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="fa-solid fa-bullseye mb-3" style="font-size: 2.5rem; color: var(--royal-blue);"></i>
+                        <h4 class="fw-bold">متابعة مع أولياء الأمور</h4>
+                        <p class="text-muted">تقارير مستمرة وتواصل دائم مع الأهل للوقوف على مستوى الطالب وتطويره.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الحجز والاتصال السريع -->
+    <section class="py-5" style="background-color: var(--royal-blue); color: white;">
+        <div class="container text-center py-4">
+            <h2 class="fw-bold mb-3">جاهز لتأمين مستقبل ابنك الدراسي؟</h2>
+            <p class="lead mb-4">الأماكن محدودة لضمان التركيز والاهتمام بكل طفل بشكل خاص.</p>
+            <div class="p-4 d-inline-block shadow-lg" style="background: rgba(255,255,255,0.1); border-radius: 20px;">
+                <h4 class="mb-3 text-warning">رقم الواتساب المباشر:</h4>
+                <a href="https://wa.me/201280548102" target="_blank" class="text-white fs-3 fw-bold text-decoration-none">
+                    <i class="fa-brands fa-whatsapp text-success me-2"></i>01280548102
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-2">جميع الحقوق محفوظة &copy; 2026 - موقع المعلمة سمية حجازي</p>
+            <small class="text-muted">تم التصميم بكل احترافية وفخامة</small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
